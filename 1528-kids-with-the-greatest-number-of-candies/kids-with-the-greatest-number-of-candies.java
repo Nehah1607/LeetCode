@@ -8,7 +8,7 @@ class Solution
           boolean flag =true;
           for(int j=0;j<candies.length;j++)
           {
-            if(candies[i]+extraCandies < candies[j])
+            if(candies[i]+extraCandies < candies[j] && i!=j)
             {
                 flag=false;;
                 break;
